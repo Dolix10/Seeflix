@@ -1,0 +1,66 @@
+# Node / JS
+node_modules/
+dist/
+dist-ssr/
+*.tgz
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage
+*.lcov
+.nyc_output
+
+# Cache
+.cache
+.parcel-cache
+.vite
+.parcel-cache/
+
+# Dependency directories
+jspm_packages/
+
+# Build outputs
+.next
+.nuxt
+.svelte-kit/
+.vitepress/dist
+out
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Misc
+.eslintcache
+.stylelintcache
+.node_repl_history
+.tern-port
+
+# Vite/Timestamps
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+

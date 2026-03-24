@@ -1,0 +1,29 @@
+.media-list {
+  padding: 40px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.media-list h2 {
+  margin: 0 0 18px 0;
+  color: #f5f3f3;
+  font-size: 1.25rem;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 24px; 
+  align-items: start;
+}
+
+.media-list-items {
+  display: flex;
+  gap: 20px;
+  align-items: start;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+

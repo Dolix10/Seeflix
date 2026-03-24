@@ -1,0 +1,23 @@
+
+.hero {
+  background: linear-gradient(180deg, #071027 0%, #0f1724 40%);
+  color: #f6f8fb;
+  width: 100%;
+  height: 320px;
+  position: relative;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero button {
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #071027;
+  background-color: #ffd54a; 
+  border: none;
+  font-weight: 700;
+}
+

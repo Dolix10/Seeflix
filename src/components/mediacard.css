@@ -1,0 +1,63 @@
+.CarteMedia {
+  min-width: 160px;
+  max-width: 260px;
+  background: linear-gradient(180deg, #0f0f0f 0%, #171717 100%);
+  color: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+}
+
+
+.CarteMedia .cover-wrapper {
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.CarteMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.CarteMedia .meta {
+  padding: 4px 2px;
+}
+
+.CarteMedia .title {
+  margin: 0 0 6px 0;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.CarteMedia .rating {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ffd54a;
+}
+
+.CarteMedia .type-badge {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  padding: 6px 8px;
+  border-radius: 999px;
+  text-transform: capitalize;
+  color: #111;
+  background: #ddd;
+  margin-top: 6px;
+}
+
+.CarteMedia .type-badge.movie {
+  background: #ffd54a;
+}
+
+.CarteMedia .type-badge.tvshow {
+  background: #7bd389;
+}
